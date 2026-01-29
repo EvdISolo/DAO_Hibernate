@@ -16,10 +16,10 @@ public interface PersonRepository extends JpaRepository<Person, PersonId> {
 
     List<Person> findByCityOfLiving(String city);
 
-    // 2. Метод для поиска по возрасту (меньше указанного, отсортировано по возрастанию)
+
     List<Person> findByAgeLessThanOrderByAgeAsc(int age);
 
-    // 3. Метод для поиска по имени и фамилии (возвращает Optional)
+
     Optional<Person> findByNameAndSurname(String name, String surname);
 
 
